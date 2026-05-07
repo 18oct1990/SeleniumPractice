@@ -1,0 +1,644 @@
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+Exception isjava.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+----TC_003_VerifyLoginDD Execution Started----
+Exception isjava.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='username']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cb98cb3f741f16f91bb77728e59f655b, findElement {value=//input[@id='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58450}, goog:processID: 24440, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58450/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cb98cb3f741f16f91bb77728e59f655b
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0398eda0f6e97fe94594281f00d89d55, findElement {using=xpath, value=//a[normalize-space()='Dashboard']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58993}, goog:processID: 13160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58993/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0398eda0f6e97fe94594281f00d89d55
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: Unable to find element with locator By.xpath: //a[normalize-space()='My Account']
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: driver.version: RemoteWebDriver
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b9672a112f8ef2b9eeffde03a89e26c1, findElement {using=xpath, value=//a[normalize-space()='Dashboard']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54168}, goog:processID: 20108, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54168/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b9672a112f8ef2b9eeffde03a89e26c1
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f5ece689233617ebd3fb50cc0db610e9, findElement {value=//a[normalize-space()='Dashboard'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60091}, goog:processID: 19692, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60091/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f5ece689233617ebd3fb50cc0db610e9
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [09cdc0e12c13ad63ae9e8c61eb9de7fc, findElement {using=xpath, value=//a[normalize-space()='Dashboard']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55507}, goog:processID: 33248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55507/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09cdc0e12c13ad63ae9e8c61eb9de7fc
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2689f50266816b874008ab9f2c029792, findElement {value=//a[normalize-space()='Dashboard'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53627}, goog:processID: 36028, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53627/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2689f50266816b874008ab9f2c029792
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2d6de4ade8ed35303adfd77865d26e6c, findElement {value=//a[normalize-space()='Dashboard'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53557}, goog:processID: 34848, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53557/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2d6de4ade8ed35303adfd77865d26e6c
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8a9645172523638a558ee3adff10d60e, findElement {value=//a[normalize-space()='Dashboard'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57085}, goog:processID: 16236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57085/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8a9645172523638a558ee3adff10d60e
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='username']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c2cd6efd9540867880563937fb50ccee, findElement {using=xpath, value=//input[@id='username']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61095}, goog:processID: 24764, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61095/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c2cd6efd9540867880563937fb50ccee
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [20f262404a3940db742abebb4ccd2af2, findElement {using=xpath, value=//a[normalize-space()='Dashboard']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64150}, goog:processID: 26904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64150/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 20f262404a3940db742abebb4ccd2af2
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b00f644d5b15fcb47ba4048e689a4cb0, findElement {value=//a[normalize-space()='Dashboard'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51745}, goog:processID: 10796, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51745/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b00f644d5b15fcb47ba4048e689a4cb0
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4060db53b848de3785de5831cce3cd33, findElement {using=xpath, value=//a[normalize-space()='Dashboard']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53959}, goog:processID: 21336, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53959/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4060db53b848de3785de5831cce3cd33
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: Unable to find element with locator By.xpath: //a[normalize-space()='Dashboard']
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: driver.version: RemoteWebDriver
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c391fc7dd9496406d921aee3b1335013, findElement {using=xpath, value=//a[normalize-space()='Dashboard']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53450}, goog:processID: 30928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53450/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c391fc7dd9496406d921aee3b1335013
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+Parsing relationship: /xl/_rels/workbook.xml.rels
+Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+Parsing relationship: /_rels/.rels
+----TC_003_VerifyLoginDD Execution Started----
+----TC_003_VerifyLoginDD Execution Completed----
+----TC_003_VerifyLoginDD Execution Started----
+Exception isorg.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Dashboard']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [06a0227bc72ee2eabfcf39b4d571fdf7, findElement {using=xpath, value=//a[normalize-space()='Dashboard']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\AMITKU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54463}, goog:processID: 27940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54463/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 06a0227bc72ee2eabfcf39b4d571fdf7
